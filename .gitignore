@@ -1,0 +1,18 @@
+# Backend kept outside the GitHub Pages repository
+PortfolioApi/
+
+# Secrets
+.env
+.env.*
+appsettings.Development.json
+
+# .NET generated files
+bin/
+obj/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
