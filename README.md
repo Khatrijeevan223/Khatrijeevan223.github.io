@@ -1,6 +1,6 @@
 # Jeevan Khatri — Developer Portfolio
 
-A responsive personal portfolio showcasing my software-development skills, projects, education, and professional goals.
+A responsive personal portfolio showcasing my software development skills, projects, education, and professional goals.
 
 ## Live Website
 
@@ -10,29 +10,20 @@ A responsive personal portfolio showcasing my software-development skills, proje
 
 - Responsive navigation and page layout
 - Animated hero section
-- About and technical-skills sections
+- About and technical skills sections
 - Project showcase
 - Education timeline
 - Contact section
 - Scroll-reveal animations
-- Jeevan AI portfolio assistant interface
-- ASP.NET Core API integration
 
 ## Technologies
-
-### Frontend
 
 - HTML5
 - CSS3
 - JavaScript
 - CSS Flexbox and Grid
 - Intersection Observer API
-
-### Backend
-
-- C#
-- ASP.NET Core Minimal API
-- OpenAI Responses API
+- Git and GitHub Pages
 
 ## Project Structure
 
@@ -45,4 +36,34 @@ portfolio/
 ├── js/
 │   └── script.js
 ├── images/
-└── PortfolioApi/
+│   └── project images and technology icons
+└── files/
+    └── resume.pdf
+```
+
+## Running the Project Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Khatrijeevan223/Khatrijeevan223.github.io.git
+```
+
+Open the project directory:
+
+```bash
+cd Khatrijeevan223.github.io
+```
+
+Then open `index.html` in a browser.
+
+## Deployment
+
+This portfolio is deployed using GitHub Pages. Changes pushed to the `main` branch are automatically published.
+
+## Author
+
+**Jeevan Khatri**
+
+- [GitHub](https://github.com/Khatrijeevan223)
+- [Portfolio](https://khatrijeevan223.github.io)
