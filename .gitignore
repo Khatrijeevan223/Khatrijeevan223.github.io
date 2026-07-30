@@ -1,18 +1,11 @@
-# Backend kept outside the GitHub Pages repository
+# Local ASP.NET Core project
+# Not part of the static portfolio
 PortfolioApi/
 
-# Secrets
-.env
-.env.*
-appsettings.Development.json
-
-# .NET generated files
-bin/
-obj/
-
-# macOS
+# macOS generated files
 .DS_Store
+**/.DS_Store
 
-# Editors
+# Editor configuration
 .vscode/
 .idea/
